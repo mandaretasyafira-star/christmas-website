@@ -1,0 +1,529 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Merry Christmas ❤️</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #09251b;
+  color: white;
+  font-family: Georgia, serif;
+  text-align: center;
+}
+
+/* HALAMAN PERTAMA */
+.hero {
+  min-height: 100vh;
+  background:
+    linear-gradient(#061b13aa, #061b13dd),
+    url("background.png") center/cover;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 30px 20px;
+}
+
+h1 {
+  color: #f0d69a;
+  font-size: 43px;
+  margin: 15px;
+}
+
+.subtitle {
+  letter-spacing: 4px;
+  color: #e1c88d;
+  font-size: 11px;
+}
+
+.my-photo {
+  width: 165px;
+  height: 210px;
+  object-fit: cover;
+  border: 3px solid #d6b66d;
+  border-radius: 15px;
+  margin: 20px;
+}
+
+p {
+  line-height: 1.8;
+  max-width: 320px;
+  color: #eee;
+}
+
+button {
+  background: #c9a45e;
+  color: #10251b;
+  border: none;
+  padding: 13px 25px;
+  border-radius: 30px;
+  margin: 15px 5px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+/* HALAMAN KADO */
+.gift-section {
+  min-height: 100vh;
+  background: linear-gradient(#123b2b, #061b13);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 30px 20px;
+}
+
+.gift {
+  font-size: 110px;
+  cursor: pointer;
+  transition: transform 0.5s;
+}
+
+.gift.open {
+  transform: rotate(-15deg) scale(1.2);
+}
+
+.santa {
+  display: none;
+  font-size: 100px;
+  animation: appear 1s ease;
+}
+
+.message {
+  display: none;
+  color: #f0d69a;
+  line-height: 1.8;
+  margin-top: 20px;
+  animation: appear 1s ease;
+}
+
+@keyframes appear {
+  from {
+    opacity: 0;
+    transform: translateY(35px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* SALJU */
+.snow {
+  position: fixed;
+  top: -20px;
+  z-index: 5;
+  pointer-events: none;
+  color: white;
+  animation: fall linear forwards;
+}
+
+@keyframes fall {
+  to {
+    transform: translateY(110vh);
+    opacity: 0;
+  }
+}
+/* HALAMAN 4 - GOD'S WORDS */
+.bible-section {
+    min-height: 100vh;
+    padding: 70px 25px;
+    background: linear-gradient(180deg, #09251b, #123b2b);
+    color: #fff;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.bible-section h2 {
+    color: #e1c88d;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.bible-section .subtitle {
+    color: #d6b66d;
+    letter-spacing: 3px;
+    font-size: 12px;
+    margin-bottom: 25px;
+}
+
+.bible-photo {
+    width: 100%;
+    max-width: 350px;
+    border-radius: 15px;
+    border: 2px solid #d6b66d;
+    margin: 20px auto;
+    display: block;
+}
+
+.bible-section p {
+    max-width: 350px;
+    line-height: 1.8;
+    color: #eee;
+}
+
+.bible-verse {
+    color: #e1c88d;
+    font-style: italic;
+    margin-top: 20px;
+}
+  /* HALAMAN 5 - A NEW YEAR, A NEW HOPE */
+
+.closing-section {
+    min-height: 100vh;
+    padding: 70px 25px;
+    background: linear-gradient(180deg, #09251b, #061810);
+    color: white;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.closing-section h2 {
+    color: #e1c88d;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.closing-section .subtitle {
+    color: #d6b66d;
+    letter-spacing: 3px;
+    font-size: 12px;
+    margin-bottom: 20px;
+}
+
+.closing-photo {
+    width: 165px;
+    height: 210px;
+    object-fit: cover;
+    border: 3px solid #d6b66d;
+    border-radius: 15px;
+    margin: 20px auto;
+    display: block;
+    box-shadow: 0 0 20px rgba(214,182,109,0.3);
+}
+
+.closing-section p {
+    max-width: 350px;
+    line-height: 1.9;
+    margin: 12px auto;
+    color: #eeeeee;
+}
+
+.closing-quote {
+    color: #e1c88d;
+    font-style: italic;
+    margin: 25px 0;
+    line-height: 1.7;
+}
+
+.closing-heart {
+    font-size: 40px;
+    margin: 15px;
+}
+
+.closing-footer {
+    color: #d6b66d;
+    margin-top: 30px;
+    letter-spacing: 2px;
+    font-size: 12px;
+}
+</style>
+</head>
+
+<body>
+
+<section class="hero">
+
+  <div class="subtitle">
+    DECEMBER 25 · SPECIAL DAY
+  </div>
+
+  <h1>Merry Christmas</h1>
+
+  <img
+    src="fotoku.png"
+    class="my-photo"
+    alt="My Christmas Photo"
+    onerror="this.style.display='none'"
+  >
+
+  <p>
+    May your Christmas be filled with
+    love, peace, happiness and beautiful memories.
+  </p>
+
+  <button onclick="toggleMusic()" id="musicButton">
+    ♫ Play Christmas Music
+  </button>
+
+  <p style="margin-top:20px">
+    ↓ Scroll down for a surprise ↓
+  </p>
+
+</section>
+
+<section class="gift-section">
+
+  <h2 style="color:#f0d69a">
+    A Little Surprise For You
+  </h2>
+
+  <p style="margin:15px">
+    Someone has prepared a special gift!
+  </p>
+
+  <div class="gift" id="gift" onclick="openGift()">
+    🎁
+  </div>
+
+  <p>Tap the gift to open it!</p>
+
+  <div class="santa" id="santa">
+    🎅
+  </div>
+
+  <div class="message" id="message">
+    <h2>HO HO HO!</h2>
+    <br>
+    Merry Christmas! ❤️
+    <br><br>
+    May your days be filled with
+    endless happiness and blessings.
+    <br><br>
+    With love, Merry Christmas!
+  </div>
+
+</section>
+
+<!-- HALAMAN 3: THE STORY OF CHRISTMAS -->
+
+<section id="christmas-story" style="
+    min-height:100vh;
+    padding:60px 25px;
+    background:linear-gradient(180deg,#123b2b,#061b13);
+    color:white;
+    text-align:center;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+">
+
+    <img src="bethlehem.png"
+alt="The Birth of Jesus"
+style="
+width:90%;
+max-width:350px;
+border-radius:18px;
+border:2px solid #d6b66d;
+margin:20px auto;
+display:block;
+box-shadow:0 0 25px #d6b66d55;
+">
+
+    <p style="
+        color:#e1c88d;
+        letter-spacing:4px;
+        font-size:11px;
+    ">THE MEANING OF DECEMBER 25</p>
+
+    <h1 style="
+        color:#e1c88d;
+        font-size:36px;
+        margin:20px 0;
+    ">The Story of Christmas</h1>
+
+    <div style="font-size:75px;">🌟</div>
+
+    <p style="line-height:1.9;max-width:400px;">
+        Christmas is a celebration of the birth of Jesus Christ,
+        a moment that brought a message of hope, love, and peace
+        to the world.
+    </p>
+
+    <p style="line-height:1.9;max-width:400px;">
+        More than two thousand years ago, Mary and Joseph
+        traveled to Bethlehem. There, Jesus was born in humble
+        surroundings and laid in a manger.
+    </p>
+
+    <p style="line-height:1.9;max-width:400px;">
+        Angels announced the good news, and shepherds came
+        to witness this special moment.
+    </p>
+
+    <p style="
+        color:#e1c88d;
+        font-style:italic;
+        line-height:1.8;
+        margin-top:20px;
+    ">
+        "The true spirit of Christmas is love,
+        humility, and kindness."
+    </p>
+
+    <div style="margin-top:35px;font-size:25px;">
+        ✨ 🕊️ ✨
+    </div>
+
+</section>
+<!-- HALAMAN 4 -->
+<section class="bible-section">
+
+    <div class="subtitle">
+        THE TRUE MEANING OF CHRISTMAS
+    </div>
+
+    <h2>A Light of Hope 🕯️</h2>
+
+    <img
+        src="godwords.png"
+        class="bible-photo"
+        alt="Open Bible and Candle"
+    >
+
+    <p>
+        Christmas is more than just a celebration.
+        It is a reminder of God's greatest gift to humanity,
+        a symbol of love, faith, and hope.
+    </p>
+
+    <h3 class="bible-verse">
+        "For unto you is born this day
+        a Saviour, which is Christ the Lord."
+    </h3>
+
+    <p>Luke 2:11</p>
+
+    <p>
+        May His light always guide our hearts,
+        and may His love bring peace into our lives.
+    </p>
+
+</section>
+  <!-- HALAMAN 5 -->
+<section class="closing-section">
+
+    <div class="subtitle">
+        A NEW CHAPTER BEGINS
+    </div>
+
+    <h2>A New Year, A New Hope ✨</h2>
+
+    <img
+        src="closing.png"
+        class="closing-photo"
+        alt="My Christmas Photo"
+    >
+
+    <div class="closing-heart">❤️</div>
+
+    <p>
+        As Christmas comes to an end,
+        may the warmth of this beautiful season
+        remain in our hearts.
+    </p>
+
+    <p>
+        May the coming year bring us
+        new opportunities, stronger faith,
+        endless happiness, and countless blessings.
+    </p>
+
+    <h3 class="closing-quote">
+        "May God guide every step we take
+        and bless every journey ahead."
+    </h3>
+
+    <p>
+        May we grow, learn, forgive,
+        and become better versions of ourselves.
+        May every prayer find its way
+        and every dream bring us closer to our purpose.
+    </p>
+
+    <h2>Happy New Year 2027! ✨</h2>
+
+    <p>
+        Thank you for being part of this beautiful year.
+        May God bless us always.
+    </p>
+
+    <div class="closing-footer">
+        WITH LOVE, FAITH & GRATITUDE
+    </div>
+
+    <div class="closing-heart">🎄❤️</div>
+
+    <p>
+        Merry Christmas & Happy New Year!
+    </p>
+
+</section>
+<audio id="music" loop>
+  <source src="christmas.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+function toggleMusic() {
+  const music = document.getElementById("music");
+  const button = document.getElementById("musicButton");
+
+  if (music.paused) {
+    music.play();
+    button.innerHTML = "♫ Pause Music";
+  } else {
+    music.pause();
+    button.innerHTML = "♫ Play Christmas Music";
+  }
+}
+
+function openGift() {
+  document.getElementById("gift").classList.add("open");
+
+  document.getElementById("santa").style.display = "block";
+
+  document.getElementById("message").style.display = "block";
+}
+
+// Snow animation
+setInterval(function() {
+  const snow = document.createElement("div");
+
+  snow.className = "snow";
+  snow.innerHTML = "❄";
+  snow.style.left = Math.random() * 100 + "vw";
+  snow.style.fontSize = (10 + Math.random() * 15) + "px";
+  snow.style.animationDuration = (4 + Math.random() * 5) + "s";
+
+  document.body.appendChild(snow);
+
+  setTimeout(function() {
+    snow.remove();
+  }, 10000);
+
+}, 250);
+</script>
+
+</body>
+</html>
